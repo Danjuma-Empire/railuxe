@@ -33,6 +33,11 @@ This is a static site. Deploy the repo root to any static host:
 - **Vercel** — import repo, output directory `.`
 - **GitHub Pages** — enable Pages from the `main` branch
 
+## Live sites
+
+- **RIA LUXE:** [rialuxe.netlify.app](https://rialuxe.netlify.app)
+- **RIA Empire:** [riaempire.netlify.app](https://riaempire.netlify.app)
+
 ## Social media
 
 All profiles use **@therialuxe**:
@@ -50,4 +55,4 @@ All profiles use **@therialuxe**:
 
 ## RIA Empire link
 
-Links to the parent site point to `https://danjuma-empire.github.io/landingpage/`. Update those URLs in `index.html` if your Empire site uses a custom domain.
+Links to the parent site point to `https://riaempire.netlify.app`.
