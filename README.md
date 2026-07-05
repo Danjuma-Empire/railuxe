@@ -27,11 +27,9 @@ Then visit `http://localhost:8080`.
 
 ## Deploy
 
-This is a static site. Deploy the repo root to any static host:
+This is a static site deployed on **Netlify** at [rialuxe.netlify.app](https://rialuxe.netlify.app).
 
-- **Netlify** — connect the repo; `_redirects` is included
-- **Vercel** — import repo, output directory `.`
-- **GitHub Pages** — enable Pages from the `main` branch
+Connect this repo to Netlify; `_redirects` is included for SPA-style routing. The parent site lives at [riaempire.netlify.app](https://riaempire.netlify.app).
 
 ## Live sites
 
